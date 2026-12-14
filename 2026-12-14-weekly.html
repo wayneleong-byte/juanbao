@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卷報｜免費 AI 課程週報 · 2026年12月14日－12月20日</title>
+<meta name="description" content="卷報第 023 號：2026年12月14日至12月20日免費 AI 課程週報，另收港台直播教學與 0 至 100 美元證書課程。">
+<style>
+:root {
+  --ink: #3d2314;
+  --ink-soft: #5c4033;
+  --rule: #2b160c;
+  --paper: #f3e6c9;
+  --paper-deep: #e8d5a8;
+  --cream: #faf3e0;
+  --accent: #8b4513;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Songti SC", "Noto Serif TC", "Libre Baskerville", Georgia, "Times New Roman", serif;
+  line-height: 1.55;
+}
+/* paper grain */
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+  mix-blend-mode: multiply;
+}
+a { color: var(--accent); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 18px 64px; position: relative; z-index: 1; }
+.masthead {
+  text-align: center;
+  border-top: 4px double var(--rule);
+  border-bottom: 4px double var(--rule);
+  padding: 18px 8px 14px;
+  background: var(--cream);
+  margin-bottom: 18px;
+  animation: masthead-in 0.9s ease-out both;
+}
+@keyframes masthead-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.masthead .logo {
+  width: 88px; height: 88px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  border: 2px solid var(--rule);
+  background: var(--paper-deep);
+}
+.masthead .eyebrow {
+  letter-spacing: 0.35em;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.masthead h1 {
+  margin: 6px 0 4px;
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.masthead .sub {
+  font-style: italic;
+  color: var(--ink-soft);
+  margin: 0;
+}
+.dateline {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  border-bottom: 1px solid var(--rule);
+  padding: 8px 2px 10px; margin-bottom: 20px;
+  font-size: 0.92rem;
+}
+.lede {
+  columns: 1;
+  border: 1px solid var(--rule);
+  background: var(--cream);
+  padding: 14px 16px;
+  margin-bottom: 28px;
+}
+.lede strong { letter-spacing: 0.04em; }
+.section-title {
+  font-size: 1.35rem;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 6px;
+  margin: 28px 0 14px;
+  letter-spacing: 0.08em;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: var(--rule);
+  transform-origin: left center;
+  animation: ink-draw 0.85s ease-out both;
+}
+@keyframes ink-draw {
+  from { transform: scaleX(0); opacity: 0.3; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+@media (min-width: 720px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+.card {
+  display: flex; flex-direction: column;
+  border: 2px solid var(--rule);
+  background: var(--cream);
+  box-shadow: 3px 3px 0 rgba(61,35,20,0.15);
+  opacity: 0;
+  transform: translateY(14px);
+  animation: fade-up 0.55s ease-out forwards;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:nth-child(1) { animation-delay: 0.05s; }
+.card:nth-child(2) { animation-delay: 0.10s; }
+.card:nth-child(3) { animation-delay: 0.15s; }
+.card:nth-child(4) { animation-delay: 0.20s; }
+.card:nth-child(5) { animation-delay: 0.25s; }
+.card:nth-child(6) { animation-delay: 0.30s; }
+.card:nth-child(7) { animation-delay: 0.35s; }
+.card:nth-child(8) { animation-delay: 0.40s; }
+.card:nth-child(9) { animation-delay: 0.45s; }
+.card:nth-child(10) { animation-delay: 0.50s; }
+.card:nth-child(11) { animation-delay: 0.55s; }
+.card:nth-child(12) { animation-delay: 0.60s; }
+.card:nth-child(n+13) { animation-delay: 0.65s; }
+@keyframes fade-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 8px 14px rgba(61,35,20,0.22);
+}
+.card-img {
+  height: 160px;
+  background: var(--paper-deep);
+  border-bottom: 1px solid var(--rule);
+  display: flex; align-items: center; justify-content: center;
+  padding: 10px;
+}
+.card-img img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto; height: auto;
+  object-fit: contain;
+}
+.card-body { padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.badge {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--rule);
+  padding: 2px 8px;
+  background: var(--paper-deep);
+}
+.card h3 { margin: 4px 0 0; font-size: 1.15rem; line-height: 1.35; }
+.card-en { font-size: 0.85rem; color: var(--ink-soft); font-style: italic; }
+.meta { margin: 0; font-size: 0.86rem; color: var(--ink-soft); }
+.desc { margin: 6px 0 0; font-size: 0.95rem; }
+.notes { margin: 0; font-size: 0.8rem; color: var(--ink-soft); }
+.btn {
+  margin-top: auto;
+  display: inline-block;
+  align-self: flex-start;
+  text-decoration: none;
+  border: 1.5px solid var(--rule);
+  padding: 6px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.btn:hover { background: var(--paper-deep); }
+.archives {
+  margin-top: 36px;
+  border-top: 2px solid var(--rule);
+  padding-top: 12px;
+}
+.archives ul { padding-left: 1.2em; }
+.footer {
+  margin-top: 28px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  border-top: 1px dashed var(--rule);
+  padding-top: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before { opacity: 0.04; }
+  .masthead, .section-title::after, .card {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .card:hover {
+    transform: none;
+    box-shadow: 3px 3px 0 rgba(61,35,20,0.15);
+  }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <img class="logo" src="images/juanbao-fde-star.png" alt="卷報 FDE STAR">
+      <div class="eyebrow">JUANBAO · FREE AI COURSES WEEKLY</div>
+      <h1>卷報</h1>
+      <p class="sub">免費 AI 課程週報 · 第 023 號 · 2026年12月14日－12月20日</p>
+    </header>
+    <div class="dateline">
+      <span>二零二六年十二月十四日（星期一）</span>
+      <span>Asia/Macau（UTC+8）</span>
+    </div>
+    <section class="lede">
+      <p><strong>本週提要：</strong>本號為第四期週報，涵蓋 2026 年 12 月 14 日至 20 日（澳門時間）。本週核實 49 項：免費線上場次 27、可報名／自學 7、港台直播教學 8、證書課程（0–100 美元）7。澳門時間重點：12/14 起每晚 20:00–22:00 有每日免費 AI Masterclass（本週改用新報名頁）；港台直播集中在 12/15–12/17 晚上，包括 AI Agent 第一堂課、Claude 三階段實戰 12/15 與 12/17 兩堂、Claude Code 實戰講座及江江教練 Claude 官方課讀書會；12/17 晚至 12/18 凌晨有 Copilot Studio「一日學會代理」與 OpenAI Codex 訓練營 301。跨時區國際場次不少在澳門凌晨，報名前請再對一次時間。</p>
+    </section>
+    <h2 class="section-title">本週免費課</h2>
+    <h2 class="section-title">本週舉行</h2>
+    <p class="notes">本週舉行 27 場已核實的線上免費課／工作坊（國際場次；港台直播見下一欄），另有 7 項可報名或自學課程。每日 Masterclass 本週改用新活動頁 luma.com/1shrkgl8，每晚 20:00–22:00 共 7 個免費票種，請按日期揀票。跨時區場次多在澳門凌晨，報名前請再對一次時間。已剔除官方頁未寫明免費票價的 Microsoft Reactor、收費或已額滿場、對象限定的 OpenAI Academy 社群場、標題寫線上但官方標示實體的場次、產品推廣／hackathon 場，以及澳門時間已超出本週的場次。</p>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="images/luma-daily-masterclass-20261214.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>每日免費 AI Masterclass（本週 12/14–12/20，每晚 20:00–22:00）</h3>
+          <div class="card-en">DAILY FREE AI Masterclass (8-10PM SGT) | Week of 14 Dec</div>
+          <p class="meta"><strong>主辦：</strong>Coach BK Han／Alaric Ong（Luma／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-14 至 2026-12-20 每日 20:00–22:00（澳門時間；源時區 20:00–22:00 SGT, Asia/Singapore, UTC+8）。請按日期到報名頁揀當日票種。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma 頁 HTTP 200，ticket_info.is_free=true；本週改用新活動頁 1shrkgl8（上週 9fxzaq7y 只列 12/7–12/13 票種）。7 個票種（Mon 14 Dec 至 Sun 20 Dec, 8-10pm SGT）type=free、is_disabled=false；registration_availability=open，sold_out=false。</p>
+          <p class="desc">每晚兩小時免費線上 Masterclass，面向非技術背景聽眾，介紹如何把 AI 做成可包裝的服務（聊天機器人、電話代理、網站、廣告與自動化等），以及定價與立刻可試的用法。</p>
+          <p class="notes">官方票種為免費。請到同一報名頁按日期揀票，並查收確認電郵內的上課登記連結。每晚 20:00 常與港台直播並場，請擇一。</p>
+          <a class="btn" href="https://luma.com/1shrkgl8" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-netcom-ai-foundation-20261214.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>免費 AI 基礎訓練：四小時認識 AI（12/14 場，澳門為當晚至翌日凌晨）</h3>
+          <div class="card-en">Free AI Foundation Training | Get AI-Ready in Just 4 Hours</div>
+          <p class="meta"><strong>主辦：</strong>NetCom Learning（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-14 23:00 至 2026-12-15 03:00（澳門時間；源時區 2026-12-14 10:00–14:00 EST, America/New_York, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale。</p>
+          <p class="desc">四小時免費線上講師課，講 AI、機器學習與生成式 AI 基本觀念、提示工程、負責任 AI 與常用工具，並以行業案例說明。官方寫可獲 4 個 PDU。</p>
+          <p class="notes">官方寫 100% Complimentary Training。主辦為培訓機構，課後或有其他課程資訊，請自行判斷。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/free-ai-foundation-training-get-ai-ready-in-just-4-hours-tickets-2005410505807" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-behind-the-prompt-20261214.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>提示之後：六個實際工作的 AI 應用（12/14 場，澳門為 12/15 清晨）</h3>
+          <div class="card-en">Behind the Prompt: Six Practical AI Applications for Real Work</div>
+          <p class="meta"><strong>主辦：</strong>Success Partners（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 05:00–07:00（澳門時間；源時區 2026-12-14 14:00–16:00 MST, America/Denver, UTC-7）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale；正文寫 Registration is free。</p>
+          <p class="desc">兩小時免費線上工作坊，以六個實例示範如何給 AI 足夠背景、檢查產出，並應用於人際跟進、研究簡報、會議紀錄、機構背景、工作流程與市場內容。參加者可獲工作簿。</p>
+          <p class="notes">報名免費；頁面另有自願建議捐款 25 美元，並非必須。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/behind-the-prompt-six-practical-ai-applications-for-real-work-tickets-2005437576777" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-toronto-gpu-20261214.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>免費 GPU 工作坊：在 H100 上微調文字轉 SQL 模型（12/14 場，澳門為 12/15 清晨）</h3>
+          <div class="card-en">Free GPU Workshop: Fine-Tune Your Own Text-to-SQL Model on an Nvidia H100 GPU</div>
+          <p class="meta"><strong>主辦：</strong>TorontoAI（Luma／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 06:00–07:00（澳門時間；源時區 2026-12-14 17:00–18:00 EST, America/Toronto, UTC-5；API start_at=2026-12-14T22:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true、require_approval=true，票種 Standard type=free。官方 JSON-LD 為 OnlineEventAttendanceMode。</p>
+          <p class="desc">一小時免費線上手作，參加者獲分配私人 H100 GPU 實驗環境，先測試小型開源模型回答 SQL 問題的成績，再用 LoRA 微調並比較前後分數，可下載模型權重與筆記本。</p>
+          <p class="notes">報名須主辦審核；名額受 GPU 實驗環境數量限制。適合懂基本 Python 與 SQL 的人。</p>
+          <a class="btn" href="https://luma.com/p3k7vylm" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-claude-smb-ifn-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>Claude 中小企業工作坊：國際創辦人網絡線上場（12/14 場，澳門為 12/15 上午）</h3>
+          <div class="card-en">Claude SMB Workshop with International Founders Network - Virtual</div>
+          <p class="meta"><strong>主辦：</strong>International Founders Network／Claude Workshops（Luma／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 08:00–10:30（澳門時間；源時區 2026-12-14 18:00–20:30 CST, America/Chicago, UTC-6；API start_at=2026-12-15T00:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true、require_approval=true，票種 Standard type=free；截稿時尚餘約 57 個名額。location_type=meet，JSON-LD 為 OnlineEventAttendanceMode。</p>
+          <p class="desc">兩個半小時免費線上手作，由 Anthropic 認可的 Claude 中小企業培訓機構主持，示範把 Claude 接到會計、網店等常用工具，現場處理查詢回覆、報價、結帳等實際工作。</p>
+          <p class="notes">報名須主辦審核。正文寫明 This event is free to attend。</p>
+          <a class="btn" href="https://luma.com/h8fd9nio" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-socialco-marketing-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>善用 Claude 與 ChatGPT 支援市場工作（12/15）</h3>
+          <div class="card-en">Get More from Claude &amp; ChatGPT: How to Use AI to Support Your Marketing</div>
+          <p class="meta"><strong>主辦：</strong>The Social Co Academy（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 18:00–19:00（澳門時間；源時區 2026-12-15 10:00–11:00 GMT, UTC+0）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale；正文寫 Online, free to attend, and open to anyone。</p>
+          <p class="desc">一小時免費線上講座，30 分鐘實用教學加 10 分鐘問答，講如何用 Claude 與 ChatGPT 協助市場工作，適合剛起步或用過但未見效的人。</p>
+          <p class="notes">主辦為市場技能培訓機構，或會介紹其他課程。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/get-more-from-claude-chatgpt-how-to-use-ai-to-support-your-marketing-tickets-2005508850960" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-prompt-along-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>Prompt Along：AI 即興提問練習（12/15 場，澳門為 12/16 清晨）</h3>
+          <div class="card-en">Prompt Along: AI Improv</div>
+          <p class="meta"><strong>主辦：</strong>Deb Haas（Luma／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 08:30–09:30（澳門時間；源時區 2026-12-15 18:30–19:30 CST, America/Chicago, UTC-6；API start_at=2026-12-16T00:30:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；registration_availability=open。</p>
+          <p class="desc">每月一次的一小時免費線上場，以即興形式由參加者提出問題或卡住的難題，一起即場撰寫提示、觀察 AI 回應並即時調整，屬互動式練習而非簡報課。</p>
+          <p class="notes">形式較輕鬆，參加者可帶自己的實際問題。</p>
+          <a class="btn" href="https://luma.com/w6dxd4do" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-llm-foundations-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>由底層認識 AI 第一講：大型語言模型基礎（12/15 場，澳門為 12/16 凌晨）</h3>
+          <div class="card-en">AI From the Ground Up, Talk 1: LLM Foundations (Online)</div>
+          <p class="meta"><strong>主辦：</strong>The AI Collective Hampton Roads（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 03:00–04:00（澳門時間；源時區 2026-12-15 14:00–15:00 EST, America/New_York, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale。正文寫原 12/8 場因網絡故障改期至 12/15。</p>
+          <p class="desc">60 分鐘免費線上講座，九講系列的第一講，用淺白語言解釋大型語言模型是甚麼、為何會「作嘢」、上下文長度的影響，以及如何提問才得到可用答案。</p>
+          <p class="notes">已改期至 12/15（美東），原報名仍有效。會後提供錄影。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/ai-from-the-ground-up-talk-1-llm-foundations-online-tickets-2005590400878" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-jobseekers-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>求職者的 AI 應用線上工作坊（12/15 場，澳門為 12/16 凌晨）</h3>
+          <div class="card-en">The Power of AI for Job Seekers Virtual Workshop</div>
+          <p class="meta"><strong>主辦：</strong>Rural Online Initiative／Utah State University Extension（Eventbrite／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 03:00–04:30（澳門時間；源時區 2026-12-15 12:00–13:30 MST, America/Denver, UTC-7）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale。</p>
+          <p class="desc">90 分鐘免費線上工作坊，由猶他州立大學推廣部支持，示範用 AI 尋找職位、辨識騙案招聘、改寫履歷要點、度身撰寫求職信及準備面試。</p>
+          <p class="notes">Zoom 連結於報名後以電郵寄出。與同日凌晨 LLM 基礎講座並場，請擇一。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/the-power-of-ai-for-job-seekers-virtual-workshop-tickets-2005168000467" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-nyc-ai-business-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>企業 AI：做得更聰明、省時並提升效率（12/15 場，澳門為 12/16 早上）</h3>
+          <div class="card-en">AI for Business: Work Smarter, Save Time &amp; Boost Productivity</div>
+          <p class="meta"><strong>主辦：</strong>NYC Department of Small Business Services（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 07:00 起（澳門時間；源時區 2026-12-15 18:00 EST, America/New_York, UTC-5）。官方頁未列結束時間。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale。</p>
+          <p class="desc">紐約市小企業服務部的免費線上手作工作坊，面向初學者，介紹 AI 的用途與限制、兩三種商業工具、撰寫清晰提示，以及如何評估 AI 產出的準確度。</p>
+          <p class="notes">主辦為政府部門。頁尾另連到其他課程說明會，與本場無關。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/ai-for-business-work-smarter-save-time-boost-productivity-tickets-2004822292445" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-github-agent-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>在 GitHub 上親手做一個 AI 代理（12/16）</h3>
+          <div class="card-en">Create your own ai agent - live!</div>
+          <p class="meta"><strong>主辦：</strong>Kerzazi Hassan（Luma／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 19:15–19:50（澳門時間；源時區 2026-12-16 12:15–12:50 CET, Europe/Zurich, UTC+1；API start_at=2026-12-16T11:15:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；location_type=meet。正文寫 free 40-minute live hands-on session。</p>
+          <p class="desc">40 分鐘免費線上手作，由零開始在 GitHub 建立一個客戶關係與會議準備 AI 代理，不需寫程式經驗。</p>
+          <p class="notes">想同步實作可先開免費 GitHub 帳戶。官方寫會錄影。</p>
+          <a class="btn" href="https://luma.com/ewcyxykp" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-claude-smb-bluelobster-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>Claude 中小企業工作坊：Blue Lobster 線上場（12/16 場，澳門為當晚至翌日凌晨）</h3>
+          <div class="card-en">Claude SMB Workshop with Blue Lobster - Virtual</div>
+          <p class="meta"><strong>主辦：</strong>Blue Lobster／Claude Workshops（Luma／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 22:30 至 2026-12-17 01:30（澳門時間；源時區 2026-12-16 09:30–12:30 EST, America/New_York, UTC-5；API start_at=2026-12-16T14:30:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true、require_approval=true，票種 Standard type=free；截稿時尚餘約 68 個名額。location_type=zoom，JSON-LD 為 OnlineEventAttendanceMode。</p>
+          <p class="desc">三小時免費線上手作，由 Anthropic 認可的培訓機構主持，示範把 Claude 接到常用商業工具，並即場完成一項真實工作。</p>
+          <p class="notes">報名須主辦審核。</p>
+          <a class="btn" href="https://luma.com/xpvyylkl" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-klarent-a11y-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>用大型語言模型做無障礙測試工作坊（12/16 場，澳門為 12/16 深夜）</h3>
+          <div class="card-en">Workshop: Accessibility testing using LLMs and harnesses</div>
+          <p class="meta"><strong>主辦：</strong>Klarent（Luma／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 23:00 至 2026-12-17 00:00（澳門時間；源時區 2026-12-16 16:00–17:00 CET, Europe/Zurich, UTC+1；API start_at=2026-12-16T15:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；location_type=meet。主辦網誌亦寫 The workshop is free。</p>
+          <p class="desc">一小時免費線上工作坊，面向測試、工程與數碼團隊，即場示範用大型語言模型對網站及應用程式執行 WCAG 2.2 無障礙測試，並整理成無障礙符合報告草稿。</p>
+          <p class="notes">主辦為測試平台公司，內容以技術示範為主。</p>
+          <a class="btn" href="https://luma.com/2h06aqgc" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-mvglobal-webinar-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>免費講座：看看 AI 能為你的工作做甚麼（12/16 場，澳門為 12/17 凌晨）</h3>
+          <div class="card-en">Free webinar: See what AI can do for your work</div>
+          <p class="meta"><strong>主辦：</strong>Carla A. Maldonado／MV Global Advisory（Luma／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 02:00–03:00（澳門時間；官方列 13:00 New York／18:00 London；API start_at=2026-12-16T18:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；location_type=zoom。</p>
+          <p class="desc">60 分鐘免費英語講座，示範如何向 AI 清楚提出要求、判斷答案可信程度，比較一般對話與了解你工作的助理的分別，並簡介代理與資料安全。</p>
+          <p class="notes">主辦另有後續付費課程，本場免費。報名時的三條問題用作揀選示範例子。</p>
+          <a class="btn" href="https://luma.com/vnq7vznt" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/eventbrite-different-brain-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>不同的腦袋，更好的工作流：免費 AI 直播工作坊（12/16 場，澳門為 12/17 早上）</h3>
+          <div class="card-en">Different Brain, Better Workflow - A Free Live AI Workshop</div>
+          <p class="meta"><strong>主辦：</strong>CL Palmer（Eventbrite／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 08:00–09:00（澳門時間；源時區 2026-12-16 19:00–20:00 EST, America/New_York, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Eventbrite HTTP 200，isFree=true，OnlineEventAttendanceMode，offers.lowPrice/highPrice=0.0，salesStatus=on_sale；正文寫 Free to attend。</p>
+          <p class="desc">60 分鐘免費線上工作坊，面向神經多樣性及同時處理多個項目的人，帶參加者揀一件耗力的重複工作，設計並測試一個可重用的 AI 輔助流程。</p>
+          <p class="notes">報名者可獲 24 小時回看。只需免費版 ChatGPT、Claude 或 Gemini。</p>
+          <a class="btn" href="https://www.eventbrite.com/e/different-brain-better-workflow-a-free-live-ai-workshop-tickets-2004601861129" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/meetup-shiftsync-evals-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>評估 AI 應用：用 DeepEval 與 Hugging Face 測試聊天機械人、RAG 與代理（12/17）</h3>
+          <div class="card-en">Evaluate AI apps: Chatbots, RAG systems &amp; AI agents using DeepEval+Hugging Face</div>
+          <p class="meta"><strong>主辦：</strong>ShiftSync London（Meetup／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 16:30–18:00（澳門時間；源時區 2026-12-17 08:30–10:00 GMT, UTC+0）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Meetup 官方頁 HTTP 200，eventType=ONLINE，OnlineEventAttendanceMode；feeSettings=null。正文寫 complete free registration。</p>
+          <p class="desc">技術向免費線上講座，講如何系統地評估生成式 AI 應用，包括 LLM-as-a-Judge、聊天機械人的相關性與幻覺、RAG 檢索質素，以及代理與 MCP 的評估方法。</p>
+          <p class="notes">須按頁內連結到 ShiftSync 社群完成免費登記。</p>
+          <a class="btn" href="https://www.meetup.com/shiftsync/events/317642559/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/meetup-agent-in-a-day-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>一日學會代理：Copilot Studio 手作工作坊（12/17 場，澳門為當晚至翌日清晨）</h3>
+          <div class="card-en">Agent in a Day | Hands on Workshop</div>
+          <p class="meta"><strong>主辦：</strong>Data &amp; AI and App Development Meetup（Meetup／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 22:00 至 2026-12-18 06:00（澳門時間；源時區 2026-12-17 09:00–17:00 EST, America/New_York, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Meetup 官方頁 HTTP 200，eventType=ONLINE，OnlineEventAttendanceMode；feeSettings=null。正文寫 FREE Microsoft Agent in a Day。</p>
+          <p class="desc">八小時免費線上手作，用 Microsoft Copilot Studio 以自然語言建立 AI 代理、延伸 Microsoft 365 Copilot 並連接整合功能。官方寫完成者可獲完成證書。</p>
+          <p class="notes">報名須審核。時段長達八小時，橫跨澳門深夜，可按需要選擇參與部分。</p>
+          <a class="btn" href="https://www.meetup.com/data-ai-and-app-development-meetup/events/317647064/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/watspeed-ds-agents-20261217.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>AI 代理時代的數據科學：甚麼仍然重要、甚麼是新的（12/17 場，澳門為 12/18 凌晨）</h3>
+          <div class="card-en">Data Science in the Age of AI Agents: What Still Matters and What&#x27;s New</div>
+          <p class="meta"><strong>主辦：</strong>WatSPEED（University of Waterloo）／線上 Zoom</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 01:00–02:00（澳門時間；源時區 2026-12-17 12:00–13:00 ET, America/Toronto, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，JSON-LD isAccessibleForFree=true，offers.price=0 CAD，OnlineEventAttendanceMode；正文寫 Free, live online。</p>
+          <p class="desc">滑鐵盧大學 WatSPEED 一小時免費線上工作坊，講 AI 代理如何改變數據科學工作、哪些核心技能仍然關鍵，並即場示範代理處理數據任務，以及人的判斷在哪裡仍不可少。</p>
+          <p class="notes">報名者會收到錄影。</p>
+          <a class="btn" href="https://watspeed.uwaterloo.ca/events/events_20261217_workshop-data-science-in-age-of-ai--dec-2026-registration-1.html" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/meetup-critical-few-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>關鍵少數：從容學 AI（12/17 場，澳門為 12/18 凌晨）</h3>
+          <div class="card-en">The Critical Few: Learn AI the Calm Way (Free, 60min)</div>
+          <p class="meta"><strong>主辦：</strong>Conscious Impact Leader South Florida（Meetup／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 02:00–03:00（澳門時間；源時區 2026-12-17 13:00–14:00 EST, America/New_York, UTC-5）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Meetup 官方頁 HTTP 200，eventType=ONLINE，OnlineEventAttendanceMode；feeSettings=null。標題寫 Free, 60min。</p>
+          <p class="desc">60 分鐘免費午間講座，面向非牟利機構領袖等，示範如何把 AI 用在最能推動使命的少數工作上，並提供即日可用的提示與問答。</p>
+          <p class="notes">須按頁內 Calendly 連結登記以取得會議連結。</p>
+          <a class="btn" href="https://www.meetup.com/conscious-impact-leader/events/317501599/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/meetup-ai-assistant-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>建立你自己的 AI 助理（12/17 場，澳門為 12/18 凌晨）</h3>
+          <div class="card-en">Build Your Own AI Assistant</div>
+          <p class="meta"><strong>主辦：</strong>AI for Community Meetup Group（Meetup／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 02:00–03:00（澳門時間；源時區 2026-12-17 10:00–11:00 PST, America/Los_Angeles, UTC-8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Meetup 官方頁 HTTP 200，eventType=ONLINE，OnlineEventAttendanceMode；feeSettings=null。主辦登記頁寫 Open to everyone。</p>
+          <p class="desc">一小時免費線上聚會，以四個現場示範說明如何把 AI 變成了解你工作方式、能製作內容並持續處理非牟利機構事務的助理，之後有問答。</p>
+          <p class="notes">Meetup 上的 RSVP 不算報名，須到 aiforcommunity.org 登記頁報名才會收到 Zoom 連結：https://aiforcommunity.org/online-meetup-registration/</p>
+          <a class="btn" href="https://www.meetup.com/ai-for-community-meetup-group/events/317571225/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/openai-codex-301-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>Codex 訓練營 301：進階自動化（12/17 場，澳門為 12/18 凌晨）</h3>
+          <div class="card-en">Codex bootcamp 301: Advanced automation</div>
+          <p class="meta"><strong>主辦：</strong>OpenAI Academy（Builders／線上直播）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 02:00–03:00（澳門時間；源時區 2026-12-17 13:00–14:00 EST／18:00–19:00 GMT）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，isOnline=true、price=0，registrationAllowedMemberTypes 含 USER 與 GUEST；頁面顯示 Register。</p>
+          <p class="desc">OpenAI 官方一小時直播，講如何把 Codex 用於進階自動化與正式開發流程，包括權限與沙箱、子代理、計劃模式、記憶、Codex SDK 與 Codex exec。</p>
+          <p class="notes">進階場，適合有經驗的開發者。或需 OpenAI Academy 免費帳戶。</p>
+          <a class="btn" href="https://academy.openai.com/public/clubs/builders-etkn1/events/codex-bootcamp-301-advanced-automation-mj6yly0sj7" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/meetup-denver-ai-scratch-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>忙碌老闆由零開始用 AI：一小時初體驗（12/17 場，澳門為 12/18 凌晨）</h3>
+          <div class="card-en">AI From Scratch for Busy Owners: First Wins in One Hour [ONLINE]</div>
+          <p class="meta"><strong>主辦：</strong>Denver AI for Small Business &amp; Founders（Meetup／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 03:00–03:45（澳門時間；源時區 2026-12-17 12:00–12:45 MST, America/Denver, UTC-7）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Meetup 官方頁 HTTP 200，eventType=ONLINE，OnlineEventAttendanceMode；feeSettings=null。正文寫 45 minutes, no cost。</p>
+          <p class="desc">45 分鐘免費線上入門，帶小企業老闆建立 Claude 帳戶、設定專案與偏好，並即場完成電郵、計劃與資料搜集等初步成果。</p>
+          <p class="notes">官方寫結尾會簡短介紹團隊的付費服務，內容部分先進行。</p>
+          <a class="btn" href="https://www.meetup.com/denver-ai-for-small-business-founders/events/317707349/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-social-media-ai-20261218.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>用 AI 把社交媒體管理工作時間減半（12/18 場，澳門為當晚）</h3>
+          <div class="card-en">How to use AI to do your social media management in half the time</div>
+          <p class="meta"><strong>主辦：</strong>Claire Abdulla（Luma／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-18 22:00–23:00（澳門時間；源時區 2026-12-18 14:00–15:00 GMT, Europe/London, UTC+0；API start_at=2026-12-18T14:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；location_type=meet。</p>
+          <p class="desc">60 分鐘免費工作坊，面向社交媒體管理者，示範用 AI 規劃、撰寫及製作內容，由構思到完成短片的實際流程，以及如何集中管理多個客戶。</p>
+          <p class="notes">會議連結於報名後以電郵寄出。</p>
+          <a class="btn" href="https://luma.com/2je1vtgi" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-finance-agents-20261218.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>建立財務代理：代理入門 101（12/18 場，澳門為 12/19 凌晨）</h3>
+          <div class="card-en">Building Finance Agents: Agents 101</div>
+          <p class="meta"><strong>主辦：</strong>Rillet（Luma／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-19 01:00–02:00（澳門時間；源時區 2026-12-18 09:00–10:00 PST, America/Los_Angeles, UTC-8；API start_at=2026-12-18T17:00:00.000Z）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free；location_type=zoom。</p>
+          <p class="desc">一小時免費線上場，屬財務代理系列的開場，講代理與聊天機械人、一般自動化的分別，代理的指令、工具、記憶與防護設計，以及多個子代理如何協作完成財務流程。</p>
+          <p class="notes">主辦為財務軟件公司，內容以觀念與方法為主。</p>
+          <a class="btn" href="https://luma.com/7rb5ukto" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-aigp-prep-20261219.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>AIGP 考試準備工作坊（12/19 場，澳門為 12/20 凌晨）</h3>
+          <div class="card-en">AIGP Preperation Workshop</div>
+          <p class="meta"><strong>主辦：</strong>Shift +（Luma／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-20 00:00–02:00（澳門時間；源時區 2026-12-19 16:00–18:00 GMT, Europe/London, UTC+0）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free。正文寫 A free, two-hour AIGP exam preparation workshop。</p>
+          <p class="desc">兩小時免費線上工作坊，為準備投考 IAPP AIGP（AI 治理專業）認證的人講解重點概念與溫習技巧，並可與其他 AI 治理從業者交流。</p>
+          <p class="notes">工作坊本身免費；AIGP 考試費另計，不屬本欄。</p>
+          <a class="btn" href="https://luma.com/i0bg4su6" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/ajay-llm-tokens-20261220.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>LLM 知識課：為甚麼 Token 與上下文限制重要（12/20）</h3>
+          <div class="card-en">LLM Knowledge Session: Why Do Tokens and Context Limits Matter?</div>
+          <p class="meta"><strong>主辦：</strong>Ajay Prajapat（官方頁／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-20 19:30–20:30（澳門時間；源時區 2026-12-20 17:00–18:00 IST, Asia/Kolkata, UTC+5:30）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，JSON-LD isAccessibleForFree=true，offers.price=0 INR，OnlineEventAttendanceMode。</p>
+          <p class="desc">60 分鐘免費線上知識分享，以小例子解釋 Token 與上下文限制，並有示範、問答及一項可在課後嘗試的練習。</p>
+          <p class="notes">主辦另提供培訓服務，本場免費。</p>
+          <a class="btn" href="https://innovatewithajay.com/webinars/free/how-llms-work-tokens-context-hallucinations" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/luma-tutorialsdojo-20261220.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">本週舉行</span>
+          <h3>模型答錯了，然後呢？（12/20）</h3>
+          <div class="card-en">Your Model Got It Wrong. Now What?</div>
+          <p class="meta"><strong>主辦：</strong>Tutorials Dojo（Luma／線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2026-12-20 22:00–23:30（澳門時間；源時區 2026-12-20 22:00–23:30 UTC+8, Asia/Manila）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Luma API HTTP 200，ticket_info.is_free=true，票種 Standard type=free。官方 JSON-LD 為 OnlineEventAttendanceMode。</p>
+          <p class="desc">90 分鐘免費線上講座，帶大家逐步閱讀 Python 機器學習實驗的程式碼與輸出，理解模型結果並學習如何解讀。</p>
+          <p class="notes">適合正在用 Python 學機器學習的人。</p>
+          <a class="btn" href="https://luma.com/yimipaas" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+    </div>
+    <h2 class="section-title">可報名／自學</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="images/tailabs-mcp.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>MCP 入門：把 Claude 接到常用工具（已改期至 2027-01-28）</h3>
+          <div class="card-en">MCP Explained: Connecting Claude to the Tools You Already Use</div>
+          <p class="meta"><strong>主辦：</strong>TAI Labs（線上）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>2027-01-28 16:00–16:30（澳門時間；源時區 16:00–16:30 GMT, UTC+0）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，JSON-LD isAccessibleForFree=true，startDate=2027-01-28T16:00:00+00:00；報名按鈕仍為 Register free。場次不在本週舉行。</p>
+          <p class="desc">30 分鐘免費線上短場，示範如何用 MCP 把 Claude 接到實際工作工具，並有問答。</p>
+          <p class="notes">已改期，不在本週舉行，惟報名仍開放。</p>
+          <a class="btn" href="https://tailabs.ai/events/427" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/nthu-ai.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>2026-TAICA 關鍵科技探索：人工智慧</h3>
+          <div class="card-en">2026-TAICA 關鍵科技探索：人工智慧</div>
+          <p class="meta"><strong>主辦：</strong>國立清華大學（清華雲 MOOC）</p>
+          <p class="meta"><strong>語言：</strong>中文</p>
+          <p class="meta"><strong>時段：</strong>學期制開放課，開課至 2026-12-31；可隨時報名自學</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍顯示報名時間 2025/09/01 - 2026/12/31、開課時間至 2026/12/31，課程費用：免費。</p>
+          <p class="desc">清華大學開放式課程，介紹人工智能如何走進生活與工作，適合想系統認識 AI 觀念的自學者。</p>
+          <p class="notes">免費開放至 2026-12-31，距今只餘約兩週。官方頁寫此課程線上成績單不予申請，故不列入證書欄。</p>
+          <a class="btn" href="https://mooc.nthu.edu.tw/course/info/459" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/google-mlcc.svg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>機器學習速成班（Google）</h3>
+          <div class="card-en">Machine Learning Crash Course</div>
+          <p class="meta"><strong>主辦：</strong>Google</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍可免費開讀。</p>
+          <p class="desc">Google 經典機器學習速成班，由基礎概念講到實作練習，適合想入門機器學習的人。</p>
+          <p class="notes">本週核實仍可免費開讀。若需完成徽章或證書，請以課程頁最新說明為準。</p>
+          <a class="btn" href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/hf-llm.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>Hugging Face 大型語言模型課程</h3>
+          <div class="card-en">Hugging Face LLM Course</div>
+          <p class="meta"><strong>主辦：</strong>Hugging Face</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方課程頁 HTTP 200，頁面仍寫 completely free and without ads。</p>
+          <p class="desc">從 Transformer 與微調講到上手使用大型語言模型的免費開源課程。</p>
+          <p class="notes">免費開讀。本欄證書課程另收同平台的 AI Agents 課程（有完成證書）。</p>
+          <a class="btn" href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/openai-academy.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>OpenAI Academy 免費課程</h3>
+          <div class="card-en">OpenAI Academy</div>
+          <p class="meta"><strong>主辦：</strong>OpenAI</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方學院頁 HTTP 200，仍開放。個別直播課或有對象限制，本欄只收可隨時開讀的學院教材。</p>
+          <p class="desc">OpenAI 官方學院的免費課程與教材，介紹 ChatGPT 與相關工具的用法。</p>
+          <p class="notes">個別課或需帳戶登入。完成證明安排請以各課頁為準。政府社群等限定場不列入本週舉行欄。</p>
+          <a class="btn" href="https://academy.openai.com/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/microsoft-genai.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>生成式 AI 初學者課程（Microsoft）</h3>
+          <div class="card-en">Generative AI for Beginners</div>
+          <p class="meta"><strong>主辦：</strong>Microsoft</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 GitHub 教材庫 HTTP 200，仍公開（21 Lessons, Get Started Building with Generative AI）。</p>
+          <p class="desc">Microsoft 開源的生成式 AI 初學者課程，涵蓋基礎觀念與實作練習。</p>
+          <p class="notes">教材公開免費。完成徽章或證書請另查 Microsoft Learn 對應學習路徑。</p>
+          <a class="btn" href="https://github.com/microsoft/generative-ai-for-beginners" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/fastai.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">可報名／自學</span>
+          <h3>給程式員嘅實務深度學習</h3>
+          <div class="card-en">Practical Deep Learning for Coders</div>
+          <p class="meta"><strong>主辦：</strong>fast.ai</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方課程頁 HTTP 200，仍寫 A free course designed for people with some coding experience。</p>
+          <p class="desc">fast.ai 經典免費課程，用實作方式教程式員深度學習與現代神經網絡。</p>
+          <p class="notes">需基本程式基礎。完成證明安排請以官方課程頁為準。</p>
+          <a class="btn" href="https://course.fast.ai/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+    </div>
+    <h2 class="section-title">Facebook／港台直播教學</h2>
+    <p class="notes">本週核實 8 場繁中線上直播或系列課（Accupass 票價 0，以及講師官方頁寫明免費、不用報名的 YouTube 直播讀書會）。已另搜 Facebook 公開結果，惟未能核實本週已排期、且時間／報名或觀看連結／免費或收費皆齊的 Facebook 專頁直播教室（Facebook 活動頁多需登入），故不以 Facebook 活動頁入正文。上期所列鼎新知識學院本週場次為收費課，行銷部落 12 月場為收費聚，窩課360 未見本週場次。已剔除實體場、說明會／招生場、會員或社群限定免費場、收費課、以及免費資格含糊的項目。</p>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-gary-claude-code-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>不會寫程式也能用 Claude Code：一小時做出第一個小工具（12/15）</h3>
+          <div class="card-en">不會寫程式也能用 Claude Code：一小時做出你的第一個小工具</div>
+          <p class="meta"><strong>主辦：</strong>Gary 談 AI（Accupass／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 10:00–11:00（澳門時間；源時區 10:00–11:00 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online，OnlineEventAttendanceMode；正文寫免費參加。</p>
+          <p class="desc">一小時免費線上分享，由空資料夾開始，現場用一段話請 Claude Code 做出記帳小網頁、加功能，再示範改壞後如何還原，並講解授權判斷、撰寫給 AI 的說明書與安全習慣。</p>
+          <p class="notes">官方註明 Claude Code 需 Claude Pro 以上付費方案或 API；沒有訂閱亦可觀看示範。不公開錄影。</p>
+          <a class="btn" href="https://www.accupass.com/event/2612090520381722457290" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-ai-simple-agent-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>AI Agent 第一堂課：一次搞懂 AI Agent（12/15）</h3>
+          <div class="card-en">【免費講座 - 必修】 AI Agent 第一堂課：一次搞懂 AI Agent 一起AI簡單學</div>
+          <p class="meta"><strong>主辦：</strong>AI 簡單學（Accupass／線上）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 20:00–21:00（澳門時間；源時區 20:00–21:00 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online，OnlineEventAttendanceMode。</p>
+          <p class="desc">一小時免費入門講座，面向不懂 AI 或不知從何開始的人，講 AI 工具、Agent 與工作流的分別、由 ChatGPT 到 Agent 時代的演進，以及駕馭 AI 的核心能力，現場示範 Codex。</p>
+          <p class="notes">標題標示「必修」，票價為 0。與同日 20:00 的 AWS Hero 講堂、每日 Masterclass 並場，請擇一。主辦另有其他課程，本場以官方票價為準。</p>
+          <a class="btn" href="https://www.accupass.com/event/2612071343111265754135" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-aws-hero-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>AWS Hero 聯盟講堂：AI Agent 可觀測性與 Apache SkyWalking（12/15）</h3>
+          <div class="card-en">AWS HERO聯盟講堂 x  Beyond Replay: AI Agent Observability with Apache SkyWalking</div>
+          <p class="meta"><strong>主辦：</strong>AWS User Group DevSecOps Taiwan（Accupass／Zoom）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-15 20:00–21:20（澳門時間；源時區 20:00–21:20 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online，OnlineEventAttendanceMode；正文寫免費票名額有限，需線上報名。</p>
+          <p class="desc">技術向免費線上講堂，由 Apache SkyWalking 創辦人吴晟以 Claude Code 開發場景為例，示範如何回放代理對話與執行、觀察 Token 用量，並追蹤檔案變更。</p>
+          <p class="notes">免費票名額有限。偏技術，適合開發者與雲端從業者。</p>
+          <a class="btn" href="https://www.accupass.com/event/2611080237433573672370" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-claude-24h-20261215.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>Claude AI 三階段實戰：24 小時線上直播課（本週 12/15、12/17）</h3>
+          <div class="card-en">【Claude AI三階段實戰應用】24H線上直播課</div>
+          <p class="meta"><strong>主辦：</strong>益思智庫股份有限公司（Accupass／Teams）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>系列於每週二、四 20:00–22:00（澳門時間）上課。本週舉行 2026-12-15、12-17；其後尚有 12/22、12/29、2027-01-05、01-07、01-12、01-14。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online；正文仍列出 12/15、12/17 等上課日期。</p>
+          <p class="desc">跨週的免費 Teams 直播課，帶學員把工作流程寫成 SOP，再轉成 Claude 可執行的 Skill，並以桌面自動化與 Claude Code 做出能實際使用的小工具。本週上課為 12/15、12/17 兩堂。</p>
+          <p class="notes">官方票價為 0。本週兩堂均與每晚 20:00 其他場次並場，請擇一。後續堂次已超出本週範圍，請按系列報名頁跟進。</p>
+          <a class="btn" href="https://www.accupass.com/event/2611040751514329689860" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-social-post-ai-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>社群貼文設計力：由視覺觀察到 AI 協作（12/16）</h3>
+          <div class="card-en">社群貼文設計力 從視覺觀察到ＡＩ協作，打造有質感的視覺內容。</div>
+          <p class="meta"><strong>主辦：</strong>歐爸行銷（Accupass／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 14:00–15:00（澳門時間；源時區 14:00–15:00 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online；正文寫費用：免費，地點：線上 Google Meet。</p>
+          <p class="desc">一小時免費線上講座，由觀察圖片的色彩、構圖與風格入手，認識提示詞的基本結構，學習把視覺細節寫成文字指令，讓 AI 生成更接近想法的圖片。</p>
+          <p class="notes">Google Meet 參與方式會在活動前按報名資料提供，請填寫常用電郵。</p>
+          <a class="btn" href="https://www.accupass.com/event/2612020526282040530843" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-peter-claude-code-20261216.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>彼得的外商隨筆：Claude Code 實戰講座（12/16）</h3>
+          <div class="card-en">《彼得的外商隨筆》Claude Code 實戰講座：解放工作中的十倍生產力</div>
+          <p class="meta"><strong>主辦：</strong>彼得的外商隨筆（Accupass／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-16 19:55–21:00（澳門時間；源時區 19:55–21:00 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online；介紹圖寫 NT$0 免費報名、每週三 20:00 線上直播。</p>
+          <p class="desc">約一小時免費線上直播，Peter 以自己一週真實工作為例，示範 Claude Code 如何整理資料與檔案、建立內容架構與文章，以及連接 Google Drive、Notion 等工作系統。</p>
+          <p class="notes">每週三晚的系列直播，題目每週不同。會議連結於報名後出現在票券內。</p>
+          <a class="btn" href="https://www.accupass.com/event/2612071414001305833023" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/accupass-agent-workflow-20261217.jpg" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>從問 AI 到讓 AI 幫你做事：第一次認識 AI Agent 工作法（12/17）</h3>
+          <div class="card-en">從問 AI 到讓 AI 幫你做事：第一次認識 AI Agent 工作法</div>
+          <p class="meta"><strong>主辦：</strong>亞洲商務暨人才賦能協會／顧哥 George（Accupass／Google Meet）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 19:50–21:00（澳門時間；源時區 19:50–21:00 GMT+8）</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 Accupass HTTP 200，registerBtn.price=0、isDisabled=false，eventPlaceType=Online；主辦官網寫免費線上精華講座，下次開課 2026/12/17。</p>
+          <p class="desc">免費線上入門講座，以白話講 ChatGPT 與 AI Agent 的分別，協助一人工作者、主管與行政人員找出適合先交給 AI 的重複工作，並確定第一個應用場景。</p>
+          <p class="notes">Accupass 所列時段為 19:50 起；主辦官網寫 20:00–21:00，請以入場通知為準。</p>
+          <a class="btn" href="https://www.accupass.com/event/2612032309521027293282" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">港台直播</span>
+          <h3>Claude 官方免費課直播讀書會：第 2 週 Claude 101（12/17）</h3>
+          <div class="card-en">Claude 官方免費課直播讀書會｜江江教練 第一季 8 週</div>
+          <p class="meta"><strong>主辦：</strong>江昱德 江江教練（YouTube 直播）</p>
+          <p class="meta"><strong>語言：</strong>繁體中文</p>
+          <p class="meta"><strong>時段：</strong>2026-12-17 20:00–21:00（澳門時間；源時區 20:00–21:00 GMT+8）。系列由 12/10 起每週四 20:00–21:00。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 講師官方課程頁 HTTP 200，寫明 12/10 起每週四 20:00～21:00、YouTube 直播、免費、不用報名；第 2 週 12/17 讀 Claude 101「用專案、技能包整理工作與知識」。</p>
+          <p class="desc">免費 YouTube 直播讀書會，講師帶大家一起讀 Anthropic 官方 Claude Academy 免費課，邊讀邊講工作上的用法，每讀一段就停下來回答留言問題。本週為 Claude 101 第二週。</p>
+          <p class="notes">免費、不用報名；訂閱講師 YouTube 頻道 @jiangyude 可在開播時收到通知。精華剪輯公開，不用加入會員。與同晚 20:00 其他場次並場，請擇一。</p>
+          <a class="btn" href="https://jiangyude.com/courses/2026-12-10-claude-academy-reading/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+    </div>
+    <h2 class="section-title">證書課程（0–100 美元）</h2>
+    <p class="notes">以下 7 項均已於 2026-12-14 在官方頁重新核實證書、完成徽章或認證考試，費用為免費或不多於 100 美元（或等值），價錢與上期相同。超過上限、價錢不明或只有付費證書的項目不列入。</p>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="images/elements-of-ai.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>Elements of AI：人工智慧入門（免費證書）</h3>
+          <div class="card-en">Elements of AI: Introduction to AI</div>
+          <p class="meta"><strong>主辦：</strong>University of Helsinki／MinnaLearn</p>
+          <p class="meta"><strong>語言：</strong>英語等歐洲語言</p>
+          <p class="meta"><strong>價錢：</strong>免費</p>
+          <p class="meta"><strong>證書：</strong>Elements of AI 完成證書</p>
+          <p class="meta"><strong>考試：</strong>課內練習與互評（非另付費監考）</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方首頁 HTTP 200，仍標示 A free online introduction to artificial intelligence for non-experts；FAQ 仍保留證書相關問題。</p>
+          <p class="desc">面向非技術背景的免費 AI 入門課，講解人工智能基本觀念、機器學習與社會影響。通過練習與互評後，可免費下載數位證書。</p>
+          <p class="notes">請到官方 FAQ 核對互評與出證流程。官網另有其他證書入口，勿與本課免費證書混淆；Building AI 若另收證書費亦不列入。</p>
+          <a class="btn" href="https://www.elementsofai.com/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/hf-agents.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>Hugging Face AI Agents 課程（免費完成證書）</h3>
+          <div class="card-en">Hugging Face AI Agents Course</div>
+          <p class="meta"><strong>主辦：</strong>Hugging Face</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>價錢：</strong>免費</p>
+          <p class="meta"><strong>證書：</strong>Hugging Face AI Agents 基礎證書／完成證書（視完成範圍）</p>
+          <p class="meta"><strong>考試：</strong>課內作業與最終挑戰，無另付費監考</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始；官方建議每章約一週，惟取證無截止日期</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍寫 The certification process is completely free，並列出基礎證書與完成證書兩種。</p>
+          <p class="desc">免費開源課程，由代理人基礎講到用常見框架動手做 AI Agent，完成指定作業與最終挑戰後可領取完成證書。</p>
+          <p class="notes">須 Hugging Face 帳戶。取證無截止日期。基礎證書須完成第一單元；完成證書須完成第一單元、一項用例作業及最終挑戰。</p>
+          <a class="btn" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/google-genai.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>生成式 AI 導論（Google Skills 完成徽章）</h3>
+          <div class="card-en">Introduction to Generative AI</div>
+          <p class="meta"><strong>主辦：</strong>Google Skills</p>
+          <p class="meta"><strong>語言：</strong>英語／多語</p>
+          <p class="meta"><strong>價錢：</strong>免費（免費方案或有每月學分）</p>
+          <p class="meta"><strong>證書：</strong>Google Skills Skill badge（完成徽章）</p>
+          <p class="meta"><strong>考試：</strong>課內挑戰實驗／徽章評核，無另付費監考</p>
+          <p class="meta"><strong>時段：</strong>自學短課，官方標示約 45 分鐘，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁（536FREE）HTTP 200，JSON-LD offers.category=Free，頁面仍寫 Earn a badge today。</p>
+          <p class="desc">Google Skills 入門微課，解釋生成式 AI 是什麼、如何應用，以及與傳統機器學習的分別，並介紹 Google 相關工具。完成後可領取技能徽章。</p>
+          <p class="notes">這是完成徽章，不是像雲端專業認證那樣的監考證書。或需 Google 帳戶；部分實驗或需免費方案額度。</p>
+          <a class="btn" href="https://www.skills.google/course_templates/536FREE" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/claude-academy.png" alt="" loading="lazy"></div>
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>Claude 101（免費完成徽章）</h3>
+          <div class="card-en">Claude 101</div>
+          <p class="meta"><strong>主辦：</strong>Anthropic（Claude Academy）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>價錢：</strong>免費</p>
+          <p class="meta"><strong>證書：</strong>Claude 101 Completion badge（完成徽章）</p>
+          <p class="meta"><strong>考試：</strong>課內測驗與完成評核，無另付費監考</p>
+          <p class="meta"><strong>時段：</strong>自學，可隨時開始</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方課程頁 HTTP 200，isAccessibleForFree=true，offers.category=Free，頁面仍列出 Completion badge。</p>
+          <p class="desc">Anthropic 官方入門課，介紹 Claude 的基本用法與提示方式。完成本課後可在官方頁領取完成徽章。</p>
+          <p class="notes">免費開讀，需任何方案的 Claude 帳戶（包括免費方案）。此為官方完成徽章，不是監考專業認證。</p>
+          <a class="btn" href="https://academy.claude.com/courses/claude-101" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>普渡大學人工智能微學程（每門 99 美元）</h3>
+          <div class="card-en">Purdue Online Artificial Intelligence Micro-credentials</div>
+          <p class="meta"><strong>主辦：</strong>Purdue Online（Purdue University）</p>
+          <p class="meta"><strong>語言：</strong>英語</p>
+          <p class="meta"><strong>價錢：</strong>每門 99 美元（勿選超過 100 美元的套裝）</p>
+          <p class="meta"><strong>證書：</strong>Purdue 完成證書＋Credly 數位徽章</p>
+          <p class="meta"><strong>考試：</strong>課內完成要求（非本刊所稱的獨立監考認證）</p>
+          <p class="meta"><strong>時段：</strong>自學／線上，官方寫平均約 15 小時完成一門，可按主題選修並疊加</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍列出 $99 Cost per Course，完成後獲完成證書與 Credly 徽章；頁面亦有 $299、$499、$599 套裝，已超過本欄 100 美元上限，請只選單門。</p>
+          <p class="desc">普渡大學線上 AI 微學程，可按興趣選修單門（例如提示工程、AI 政策、機器學習實作等），每門約 15 小時、99 美元，完成後獲校方完成證書與 Credly 徽章。</p>
+          <p class="notes">請選單門 99 美元課程；套裝組合可能超過本欄 100 美元上限。實際繳費與退款規則以報名頁為準。</p>
+          <a class="btn" href="https://www.purdue.edu/online/artificial-intelligence-micro-credentials/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>Google Cloud 生成式 AI Leader 認證考試（99 美元）</h3>
+          <div class="card-en">Google Cloud Certified – Generative AI Leader</div>
+          <p class="meta"><strong>主辦：</strong>Google Cloud</p>
+          <p class="meta"><strong>語言：</strong>英語等</p>
+          <p class="meta"><strong>價錢：</strong>考試費 99 美元（另加適用稅項）</p>
+          <p class="meta"><strong>證書：</strong>Google Cloud Certified – Generative AI Leader</p>
+          <p class="meta"><strong>考試：</strong>有，90 分鐘正式認證考試</p>
+          <p class="meta"><strong>時段：</strong>考試 90 分鐘；可選線上監考或考試中心。準備課程另計，可按官方 exam guide 自學。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍寫 Registration fee: $99 (plus tax where applicable)。</p>
+          <p class="desc">面向業務與非深度技術角色的 Google Cloud 生成式 AI 領袖認證，考生成式 AI 基礎、Google Cloud 產品、提升模型產出的方法，以及成功落地策略。</p>
+          <p class="notes">所列為單次考試費；重考須再付。準備課或雲端實習費用另計。請以應考當地稅項與官方考規為準。</p>
+          <a class="btn" href="https://cloud.google.com/learn/certification/generative-ai-leader" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">證書課程</span>
+          <h3>AWS 認證：AI 業務策略師（目前 beta 考試 50 美元）</h3>
+          <div class="card-en">AWS Certified AI Business Strategist</div>
+          <p class="meta"><strong>主辦：</strong>Amazon Web Services</p>
+          <p class="meta"><strong>語言：</strong>英語等</p>
+          <p class="meta"><strong>價錢：</strong>目前 beta 50 美元（標準價 100 美元）</p>
+          <p class="meta"><strong>證書：</strong>AWS Certified AI Business Strategist</p>
+          <p class="meta"><strong>考試：</strong>有，正式認證考試（目前為 beta 價）</p>
+          <p class="meta"><strong>時段：</strong>考試可於官方頁預約。請以報名當日官方考規為準。</p>
+          <p class="meta"><strong>報名／核實：</strong>2026-12-14 官方頁 HTTP 200，仍寫 Exam cost 50 USD (beta exam pricing; standard exam price is 100 USD)，並標示 (beta exam)。</p>
+          <p class="desc">AWS 業務向 AI 認證，考如何評估 AI 投資、做商業論證、設計治理並在組織內擴大採用。目前仍標示為測試（beta）考試價。</p>
+          <p class="notes">截稿時官方仍寫 beta 價 50 美元、標準價 100 美元。若 beta 結束後只剩標準價，仍在 100 美元上限內，惟請以報名當日官方價錢為準。</p>
+          <a class="btn" href="https://aws.amazon.com/certification/certified-ai-business-strategist/" target="_blank" rel="noopener">官方連結 →</a>
+        </div>
+      </article>
+    </div>
+    <section class="archives">
+      <h2 class="section-title">過刊</h2>
+      <ul>
+        <li><a href="index.html">今期週報（第 023 號，2026-12-14－20）</a></li>
+        <li><a href="2026-12-07-weekly.html">第 022 號週報（2026-12-07－13）</a></li>
+        <li><a href="2026-11-30-weekly.html">第 021 號週報（2026-11-30－12-06）</a></li>
+        <li><a href="2026-11-21-weekly.html">第 020 號週報（2026-11-21－27）</a></li>
+        <li><a href="2026-11-21.html">第 019 號日刊（2026-11-21）</a></li>
+        <li><a href="2026-11-20.html">2026-11-20（第 018 號）</a></li>
+        <li><a href="2026-11-19.html">2026-11-19（第 017 號）</a></li>
+        <li><a href="2026-11-18.html">2026-11-18（第 016 號）</a></li>
+      </ul>
+      <p class="notes">2026-11-06、2026-11-07、2026-11-08 未出刊。第 019 號及更早為日刊；由第 020 號起改為週報。</p>
+    </section>
+    <footer class="footer">
+      <p>資料以各官方報名頁及公開 API 於 2026-12-14（Asia/Macau）核實；時區已換算為澳門時間（UTC+8）。本刊只收線上、已寫明免費或票價為 0 的課程／工作坊；證書欄可含 0 至 100 美元（或等值上限）且有可核實證書或完成證明的課程。已剔除院校限定、未寫明免費票價的 Microsoft Reactor、實體或混成實體場、會員限定或說明會招生場、帶貨／變現／開發名單場、已額滿或已取消、時段含糊、以及價錢或證書來源不明的項目。報名須審核或有地區／對象限制者已在卡片註明。連結如有變更，請以官方頁為準。</p>
+      <p>資料檔：courses-2026-12-14-weekly.json · 時區 Asia/Macau（UTC+8）· 第 023 號 · 產生時間 2026-12-14T09:24:37+08:00</p>
+    </footer>
+  </div>
+</body>
+</html>
